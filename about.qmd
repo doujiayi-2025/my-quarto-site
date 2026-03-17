@@ -1,0 +1,11 @@
+---
+title: "关于我"
+---
+我是一名正在学习数据分析与可重复性研究的学生。
+目前我正在学习：
+- Git 与 GitHub 协作
+- Quarto 文档与网站制作
+- Positron 编辑器
+- AI 辅助编程
+我的联系方式：1362075859@qq.com
+About this site
